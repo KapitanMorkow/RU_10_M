@@ -1322,6 +1322,16 @@ let ru_2010_m = [
 		pack : RU_2010_M_PACK_1,
 		group : 'ELMAN',
 		song : "Мой океан (2018)"
+	},
+	{
+		pack : RU_2010_M_PACK_3,
+		group : 'Кравц',
+		song : "Обнуляй (2012)"
+	},
+	{
+		pack : RU_2010_M_PACK_3,
+		group : 'Кравц',
+		song : "Вспоминать (2010)"
 	}
 ];
 
