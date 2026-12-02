@@ -886,7 +886,7 @@ let ru_2010_m = [
 		song : "Корабли (2018)"
 	},
 	{
-		pack : RU_2010_M_PACK_3,
+		pack : RU_2010_M_PACK_2,
 		group : 'Loc-Dog',
 		song : "Снимки (2019)"
 	},
@@ -1332,6 +1332,11 @@ let ru_2010_m = [
 		pack : RU_2010_M_PACK_3,
 		group : 'Кравц',
 		song : "Вспоминать (2010)"
+	},
+	{
+		pack : RU_2010_M_PACK_2,
+		group : 'Loc-Dog',
+		song : "На расстоянии (2016)"
 	}
 ];
 
